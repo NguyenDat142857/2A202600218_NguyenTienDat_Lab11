@@ -1,5 +1,3 @@
-Dưới đây là phiên bản **viết lại hoàn toàn, chi tiết hơn, học thuật hơn và “khó bị trùng”**, bạn có thể dùng trực tiếp để nộp 👇
-
 ---
 
 # 📄 Individual Report — Assignment 11 (Rewritten & Enhanced)
